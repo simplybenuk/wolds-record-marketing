@@ -24,6 +24,24 @@ Generate branded static HTML pages at `/privacy/index.html` and `/terms/index.ht
 npm run build:legal
 ```
 
+## Browser tests
+
+Playwright runs smoke tests against the static site in headless Chromium, at desktop and mobile (Pixel 7) sizes. It starts its own server on port 4317.
+
+First-time setup:
+
+```bash
+npm install
+npx playwright install chromium
+```
+
+Commands:
+
+- `npm test` runs the tests. On a failure, `npx playwright show-report` opens the report, with a screenshot and trace for each failing test.
+- `npm run screenshots` saves full-page screenshots of every page at both sizes to `screenshots/`.
+
+The tests check that each page loads without script errors or broken local files, has no horizontal scroll, and links only to internal pages that exist. They also check that the homepage FAQ items open and that the cookie banner appears on a first visit. Requests that leave localhost are blocked, so test runs send no analytics hits and submit nothing to the founding form endpoint. To test a new page, add its path to `PAGES` in `tests/pages.spec.mjs` and `tests/screenshots.mjs`.
+
 ## Deploy to GitHub Pages
 
 1. Push this repository to GitHub.
