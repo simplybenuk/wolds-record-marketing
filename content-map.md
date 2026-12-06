@@ -35,7 +35,7 @@
 ## 5) FAQ
 - **Purpose:** Reduce sign-up friction with quick answers.
 - **Headline:** Frequently asked questions.
-- **Supporting copy:** Answers for launch status, audience, app access, payment security, and support channel.
+- **Supporting copy:** Answers for launch status, audience (canine massage, physio, hydro and rehab), other species (dogs only for now), app access, payment security, and support channel.
 - **CTA text:** None in this section.
 
 ## 6) Footer
