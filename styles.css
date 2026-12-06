@@ -859,6 +859,41 @@ summary {
   color: var(--text-soft);
 }
 
+/* Fit all four columns on phones instead of clipping the Pro column */
+@media (max-width: 47.99rem) {
+  .compare-table {
+    font-size: 0.875rem;
+  }
+
+  .compare-table thead th,
+  .compare-table tbody th,
+  .compare-table tbody td {
+    padding: 0.75rem 0.5rem;
+  }
+
+  .compare-table thead th:first-child,
+  .compare-table tbody th {
+    padding-left: 0.85rem;
+  }
+}
+
+@media (max-width: 22.49rem) {
+  .compare-table {
+    font-size: 0.8125rem;
+  }
+
+  .compare-table thead th,
+  .compare-table tbody th,
+  .compare-table tbody td {
+    padding: 0.65rem 0.3rem;
+  }
+
+  .compare-table thead th:first-child,
+  .compare-table tbody th {
+    padding-left: 0.6rem;
+  }
+}
+
 .feat-yes {
   color: var(--primary);
   font-weight: 700;
