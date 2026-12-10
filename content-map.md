@@ -15,15 +15,15 @@
 ## 3) Features
 - **Purpose:** Show concrete capability set.
 - **Headline:** Core features for day-to-day record management.
-- **Supporting copy:** Feature cards for client/case records, session history, workflows, subscriptions, access anywhere, and knowledge base support.
+- **Supporting copy:** Feature cards for dog and owner records, session notes (including the beta hydrotherapy note), files and photos, vet reports and consent, follow-up, access anywhere, and free to start.
 - **CTA text:** None in this section.
 
 ## 4) Pricing / Access
 - **Purpose:** Communicate plan availability and pricing clearly.
 - **Headline:** Simple pricing for canine therapists.
-- **Supporting copy:** Free (£0, 4 sessions/month), Starter (£9.99/month, unlimited), Pro (£19.99/month, unlimited + branding + export). Prices are monthly in GBP.
+- **Supporting copy:** Free (£0, 4 sessions/month, 250 MB file storage), Starter (£9.99/month, unlimited, 2 GB), Pro (£19.99/month, unlimited + branding + export, 10 GB). Prices are monthly in GBP. File storage is shared by the practice.
 - **CTA text:** Get started free, Start with Starter, Go Pro — all link to app.woldsrecord.com.
-- **Dedicated page:** `/pricing/index.html` — plan cards + accessible comparison table.
+- **Dedicated page:** `/pricing/index.html` — plan cards, accessible comparison table, and a "How file uploads work" section (`#file-uploads`): PDF/JPEG/PNG, 10 MB per file, shared practice storage, uploads stop at the limit, private to the practice, Pro exports include originals.
 
 ## IAAT member benefit (unlisted)
 - **Purpose:** Direct-link page for IAAT members. Not in navigation or search (`noindex, follow`).
@@ -35,7 +35,7 @@
 ## 5) FAQ
 - **Purpose:** Reduce sign-up friction with quick answers.
 - **Headline:** Frequently asked questions.
-- **Supporting copy:** Answers for launch status, audience (canine massage, physio, hydro and rehab), other species (dogs only for now), app access, payment security, and support channel.
+- **Supporting copy:** Answers for launch status, audience (canine massage, physio, hydro and rehab), other species (dogs only for now), file uploads, the hydrotherapy session note (beta), app access, and support channel.
 - **CTA text:** None in this section.
 
 ## 6) Footer
