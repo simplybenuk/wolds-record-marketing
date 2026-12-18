@@ -35,6 +35,7 @@
 
   <!-- Silktide cookie banner -->
   <link rel="stylesheet" href="/cookie-banner/silktide-consent-manager.css">
+  <script src="/assets/js/posthog.js"></script>
   <script src="/cookie-banner/silktide-consent-manager.js"></script>
   <script>
     silktideCookieBannerManager.updateCookieBannerConfig({
@@ -46,8 +47,8 @@
           id: "analytics",
           name: "Analytics",
           required: false,
-          onAccept: function() { gtag('consent', 'update', { analytics_storage: 'granted' }); },
-          onReject: function() { gtag('consent', 'update', { analytics_storage: 'denied' }); }
+          onAccept: function() { gtag('consent', 'update', { analytics_storage: 'granted' }); woldsAnalytics.enablePosthog(); },
+          onReject: function() { gtag('consent', 'update', { analytics_storage: 'denied' }); woldsAnalytics.disablePosthog(); }
         }
       ],
       text: {
@@ -96,7 +97,7 @@
       </nav>
       <a class="button button-secondary"
          href="https://app.woldsrecord.com"
-         onclick="trackEvent('cta_click_sign_in')">
+         onclick="trackEvent('cta_click_sign_in', { location: 'header' })">
          Sign In
       </a>
     </div>
@@ -323,10 +324,11 @@
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
   <script>
-    function trackEvent(name) {
+    function trackEvent(name, params) {
       if (typeof gtag === 'function') {
-        gtag('event', name);
+        gtag('event', name, params || {});
       }
+      if (window.woldsAnalytics) woldsAnalytics.capture(name, params);
     }
   </script>
 </body>

@@ -36,6 +36,7 @@
 
   <!-- ✅ Silktide cookie banner -->
   <link rel="stylesheet" href="cookie-banner/silktide-consent-manager.css">
+  <script src="/assets/js/posthog.js"></script>
   <script src="cookie-banner/silktide-consent-manager.js"></script>
 
   <script>
@@ -53,10 +54,10 @@
           name: "Analytics",
           required: false,
           onAccept: function() {
-            gtag('consent', 'update', { analytics_storage: 'granted' });
+            gtag('consent', 'update', { analytics_storage: 'granted' }); woldsAnalytics.enablePosthog();
           },
           onReject: function() {
-            gtag('consent', 'update', { analytics_storage: 'denied' });
+            gtag('consent', 'update', { analytics_storage: 'denied' }); woldsAnalytics.disablePosthog();
           }
         }
       ],
@@ -108,7 +109,7 @@
         </nav>
         <a class="button button-secondary"
            href="https://app.woldsrecord.com"
-           onclick="trackEvent('cta_click_sign_in')">
+           onclick="trackEvent('cta_click_sign_in', { location: 'header' })">
            Sign In
         </a>
       </div>
@@ -126,12 +127,12 @@
             <div class="cta-group">
               <a class="button button-primary" 
                  href="https://app.woldsrecord.com"
-                 onclick="trackEvent('cta_click_join_free')">
+                 onclick="trackEvent('cta_click_join_free', { location: 'hero' })">
                  Join Free
               </a>
               <a class="button button-secondary"
                  href="https://app.woldsrecord.com"
-                 onclick="trackEvent('cta_click_sign_in')">
+                 onclick="trackEvent('cta_click_sign_in', { location: 'hero' })">
                  Sign In
               </a>
             </div>
@@ -306,11 +307,21 @@
       document.getElementById('year').textContent = new Date().getFullYear();
     </script>
     <script>
-      function trackEvent(name) {
+      function trackEvent(name, params) {
         if (typeof gtag === 'function') {
-          gtag('event', name);
+          gtag('event', name, params || {});
         }
+        if (window.woldsAnalytics) woldsAnalytics.capture(name, params);
       }
+
+      document.querySelectorAll('#faq details').forEach(function (item) {
+        item.addEventListener('toggle', function () {
+          if (!item.open) return;
+          trackEvent('faq_opened', {
+            question: item.querySelector('summary').textContent.trim()
+          });
+        });
+      });
     </script>
   </body>
 </html>
