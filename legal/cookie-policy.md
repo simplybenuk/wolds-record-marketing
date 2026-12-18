@@ -23,7 +23,7 @@ We use the following categories of cookies:
 If you consent to Analytics cookies, we use:
 
 - **Google Analytics 4 (GA4)** on the marketing site (woldsrecord.com)
-- **PostHog** in the application (app.woldsrecord.com)
+- **PostHog** on the marketing site (woldsrecord.com) and in the application (app.woldsrecord.com)
 
 These tools help us understand traffic patterns, product usage, and improve content and user experience.
 
@@ -32,6 +32,10 @@ These tools help us understand traffic patterns, product usage, and improve cont
 We use a consent banner to manage cookie choices. Analytics cookies are disabled by default and are only enabled when you explicitly accept them.
 
 You can update your preferences at any time using the cookie settings controls shown on the site.
+
+### If you reject Analytics cookies
+
+If you reject Analytics cookies on the marketing site (woldsrecord.com), we still count page views and clicks with PostHog's cookieless mode. It stores nothing on your device. PostHog counts visits using a one-way hash of your IP address and browser details, combined with a secret value that changes every day, so it can't recognise you across days or link visits to you. Your IP address is not stored. If you make no choice, nothing is sent.
 
 ## How long cookies are stored
 

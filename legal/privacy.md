@@ -42,7 +42,7 @@ We use trusted third-party providers, including:
 - Stripe – Wolds Record plan billing and, where enabled, client payments for bookings through Stripe Connect and Stripe Checkout, as described below
 - Resend – system-generated transactional emails
 - Google Analytics 4 (GA4) – marketing website analytics (with consent)
-- PostHog – product analytics in the application
+- PostHog – marketing website analytics (with consent) and product analytics in the application
 
 ### Stripe payments
 
@@ -74,10 +74,10 @@ Stripe also acts as an independent controller for some purposes, including fraud
 
 Analytics tools are used in different contexts:
 
-- Marketing site analytics: Google Analytics 4 (GA4)
+- Marketing site analytics: Google Analytics 4 (GA4) and PostHog, only after you accept Analytics cookies
 - Application analytics: PostHog
 
-Where required, analytics are controlled through consent settings.
+Where required, analytics are controlled through consent settings. If you reject Analytics cookies on the marketing site, PostHog counts visits without cookies, as described in our [cookie policy](/cookie-policy/).
 
 ## Data security
 
