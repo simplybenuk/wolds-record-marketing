@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: 2026-11-11_
+_Last updated: 2026-12-19_
 
 Benjamin Whitfield-Heap, trading as Wolds Record ("Wolds Record", "we", "us", "our") respects your privacy and is committed to protecting your personal information.
 
@@ -77,7 +77,7 @@ Analytics tools are used in different contexts:
 - Marketing site analytics: Google Analytics 4 (GA4) and PostHog, only after you accept Analytics cookies
 - Application analytics: PostHog
 
-Where required, analytics are controlled through consent settings. If you reject Analytics cookies on the marketing site, PostHog counts visits without cookies, as described in our [cookie policy](/cookie-policy/).
+On the marketing site, you can change or withdraw your choice at any time in Cookie preferences. If you have not accepted Analytics cookies or withdraw consent, we do not send new marketing analytics events. See our [cookie policy](/cookie-policy/).
 
 ## Data security
 

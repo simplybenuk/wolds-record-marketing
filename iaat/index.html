@@ -28,21 +28,9 @@
   <meta property="og:url" content="https://www.woldsrecord.com/iaat/" />
   <meta property="og:image" content="https://www.woldsrecord.com/assets/images/wolds-record-logo-bg-white-small.png" />
 
-  <!-- Google Consent Mode (default = denied) -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', {
-      analytics_storage: 'denied',
-      ad_storage: 'denied',
-      ad_user_data: 'denied',
-      ad_personalization: 'denied'
-    });
-  </script>
-
   <!-- Silktide cookie banner -->
   <link rel="stylesheet" href="/cookie-banner/silktide-consent-manager.css">
-  <script src="/assets/js/posthog.js"></script>
+  <script src="/assets/js/posthog.js?v=consent-only"></script>
   <script src="/cookie-banner/silktide-consent-manager.js"></script>
   <script>
     silktideCookieBannerManager.updateCookieBannerConfig({
@@ -54,8 +42,8 @@
           id: "analytics",
           name: "Analytics",
           required: false,
-          onAccept: function() { gtag('consent', 'update', { analytics_storage: 'granted' }); woldsAnalytics.enablePosthog(); },
-          onReject: function() { gtag('consent', 'update', { analytics_storage: 'denied' }); woldsAnalytics.disablePosthog(); }
+          onAccept: function() { woldsAnalytics.allow(); },
+          onReject: function() { woldsAnalytics.stop(); }
         }
       ],
       text: {
@@ -68,13 +56,6 @@
         preferences: { title: "Cookie preferences" }
       }
     });
-  </script>
-
-  <!-- Google Analytics (respects consent mode) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N82QYB8HRH"></script>
-  <script>
-    gtag('js', new Date());
-    gtag('config', 'G-N82QYB8HRH');
   </script>
 
   <link rel="stylesheet" href="/styles.css" />
@@ -304,9 +285,6 @@
   </script>
   <script>
     function trackEvent(name, params) {
-      if (typeof gtag === 'function') {
-        gtag('event', name, params || {});
-      }
       if (window.woldsAnalytics) woldsAnalytics.capture(name, params);
     }
   </script>

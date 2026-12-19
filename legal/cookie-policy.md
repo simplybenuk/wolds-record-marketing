@@ -1,6 +1,6 @@
 # Cookie Policy
 
-_Last updated: 2026-06-23_
+_Last updated: 2026-12-19_
 
 This Cookie Policy explains how Benjamin Whitfield-Heap, trading as Wolds Record ("Wolds Record", "we", "us", "our") uses cookies and similar technologies on:
 
@@ -33,9 +33,7 @@ We use a consent banner to manage cookie choices. Analytics cookies are disabled
 
 You can update your preferences at any time using the cookie settings controls shown on the site.
 
-### If you reject Analytics cookies
-
-If you reject Analytics cookies on the marketing site (woldsrecord.com), we still count page views and clicks with PostHog's cookieless mode. It stores nothing on your device. PostHog counts visits using a one-way hash of your IP address and browser details, combined with a secret value that changes every day, so it can't recognise you across days or link visits to you. Your IP address is not stored. If you make no choice, nothing is sent.
+On the marketing site, Google Analytics and PostHog do not start unless you accept Analytics cookies. If you reject them, make no choice, or withdraw consent, the site does not send new analytics events.
 
 ## How long cookies are stored
 
