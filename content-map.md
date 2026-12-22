@@ -4,7 +4,7 @@
 - **Purpose:** Immediate clarity on what the product does and why it matters.
 - **Headline:** Professional record keeping without the admin overload.
 - **Supporting copy:** Wolds Record keeps sessions, cases, and client records organised so users save time and stay focused.
-- **CTA text:** Join the Beta (primary), Sign In (secondary).
+- **CTA text:** Join Free (primary), Sign In (secondary).
 
 ## 2) Value Proposition
 - **Purpose:** Explain practical outcomes in plain language.
