@@ -7,7 +7,7 @@ import { blockExternal, dismissCookieBanner } from "./fixtures.mjs";
 
 const PORT = Number(process.env.PORT || 4318);
 const BASE = `http://localhost:${PORT}`;
-const PAGES = ["/", "/pricing/", "/founding/", "/iaat/", "/privacy/", "/terms/", "/cookie-policy/"];
+const PAGES = ["/", "/pricing/", "/iaat/", "/privacy/", "/terms/", "/cookie-policy/"];
 const VIEWPORTS = { desktop: devices["Desktop Chrome"], mobile: devices["Pixel 7"] };
 
 const server = spawn("python3", ["-m", "http.server", String(PORT)], { stdio: "ignore" });

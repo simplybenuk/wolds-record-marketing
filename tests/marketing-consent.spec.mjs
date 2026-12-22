@@ -43,7 +43,7 @@ async function expectNoSdk(page, requested) {
   expect(await page.evaluate(() => [typeof window.gtag, typeof window.posthog])).toEqual(["undefined", "undefined"]);
 }
 
-for (const path of ["/", "/pricing/", "/founding/", "/iaat/"]) {
+for (const path of ["/", "/pricing/", "/iaat/"]) {
   test(`${path} blocks both analytics SDKs before consent and after Reject`, async ({ page }) => {
     const requested = await analyticsStubs(page);
     await page.goto(path);
