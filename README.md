@@ -1,6 +1,6 @@
 # Wolds Record Marketing Site
 
-A lightweight, one-page marketing website for **Wolds Record** that is designed for trust, clarity, and beta signups.
+A lightweight, one-page marketing website for **Wolds Record** that is designed for trust, clarity, and free sign-ups.
 
 ## Run locally
 
@@ -40,7 +40,7 @@ Commands:
 - `npm test` runs the tests. On a failure, `npx playwright show-report` opens the report, with a screenshot and trace for each failing test.
 - `npm run screenshots` saves full-page screenshots of every page at both sizes to `screenshots/`.
 
-The tests check that each page loads without script errors or broken local files, has no horizontal scroll, and links only to internal pages that exist. They also check that the homepage FAQ items open and that the cookie banner appears on a first visit. Requests that leave localhost are blocked, so test runs send no analytics hits and submit nothing to the founding form endpoint. To test a new page, add its path to `PAGES` in `tests/pages.spec.mjs` and `tests/screenshots.mjs`.
+The tests check that each page loads without script errors or broken local files, has no horizontal scroll, and links only to internal pages that exist. They also check that the homepage FAQ items open and that the cookie banner appears on a first visit. Requests that leave localhost are blocked, so test runs send no analytics hits. To test a new page, add its path to `PAGES` in `tests/pages.spec.mjs` and `tests/screenshots.mjs`.
 
 ## Deploy to GitHub Pages
 
@@ -68,9 +68,9 @@ Search for `TODO: Replace` in `index.html` for:
 - pricing details
 - screenshot / image paths
 
-## Founding Practitioner capacity
+## Retired /founding/ page
 
-The offer page uses a manual switch because the static site does not track application count. In `founding/index.html`, change `data-founding-full="false"` on the `<body>` element to `data-founding-full="true"` when all 20 places are filled. The full state closes the application form, hides founding-only details, and routes the primary calls to action to the free basic signup. It carries through `utm_source`, `utm_medium`, `utm_campaign`, and `utm_content`.
+The public Founding Practitioner offer has ended. `founding/index.html` only redirects old links to the homepage, keeping any `utm_` parameters. The original page and its terms are in the git history.
 
 ## Using your provided images
 

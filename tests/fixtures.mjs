@@ -1,7 +1,6 @@
 import { test as base, expect } from "@playwright/test";
 
-// Block requests that leave localhost so tests never send analytics hits
-// or submit the founding form to the live endpoint.
+// Block requests that leave localhost so tests never send analytics hits.
 export async function blockExternal(target) {
   await target.route(/^https?:\/\/(?!localhost[:/])/, (route) => route.abort());
 }

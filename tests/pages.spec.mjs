@@ -3,7 +3,6 @@ import { test, expect } from "./fixtures.mjs";
 const PAGES = [
   "/",
   "/pricing/",
-  "/founding/",
   "/iaat/",
   "/privacy/",
   "/terms/",
@@ -49,6 +48,12 @@ for (const path of PAGES) {
     });
   });
 }
+
+test("retired /founding/ link goes to the homepage and keeps its query", async ({ page }) => {
+  await page.goto("/founding/?utm_source=test");
+  await expect(page).toHaveURL(/^http:\/\/localhost:\d+\/\?utm_source=test$/);
+  await expect(page.locator("#hero-title")).toBeVisible();
+});
 
 test("homepage FAQ items open", async ({ page }) => {
   await page.goto("/");
