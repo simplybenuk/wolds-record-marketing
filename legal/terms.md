@@ -1,6 +1,6 @@
 # Terms and Conditions
 
-_Last updated: 2026-11-04_
+_Last updated: 2026-12-23_
 
 These Terms and Conditions ("Terms") govern your use of Wolds Record provided by Benjamin Whitfield-Heap, trading as Wolds Record.
 
@@ -30,7 +30,7 @@ We aim to provide reliable service but do not guarantee uninterrupted availabili
 
 ## Fees and billing
 
-If paid plans are introduced, applicable fees and billing terms will be presented before purchase.
+Wolds Record offers free and paid plans. For paid plans, applicable fees and billing terms are presented before purchase.
 
 ## Communications
 
