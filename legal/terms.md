@@ -52,7 +52,7 @@ We may update these Terms from time to time. Continued use of the service after 
 
 We use different analytics providers depending on context:
 
-- Google Analytics 4 (GA4) on the marketing website
+- Google Analytics 4 (GA4) and PostHog on the marketing website, with consent
 - PostHog in the application
 
 ## Contact
