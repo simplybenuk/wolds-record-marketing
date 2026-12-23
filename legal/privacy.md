@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: 2026-12-19_
+_Last updated: 2026-12-23_
 
 Benjamin Whitfield-Heap, trading as Wolds Record ("Wolds Record", "we", "us", "our") respects your privacy and is committed to protecting your personal information.
 
@@ -40,7 +40,7 @@ We use trusted third-party providers, including:
 - Supabase – database and authentication infrastructure
 - Vercel – hosting infrastructure
 - Stripe – Wolds Record plan billing and, where enabled, client payments for bookings through Stripe Connect and Stripe Checkout, as described below
-- Resend – system-generated transactional emails
+- Resend – system-generated transactional emails and, where a practice uses them, owner and vet form emails, as described below
 - Google Analytics 4 (GA4) – marketing website analytics (with consent)
 - PostHog – marketing website analytics (with consent) and product analytics in the application
 
@@ -60,11 +60,23 @@ Stripe may process personal data outside the UK, including in the United States.
 
 When booking emails are enabled, Wolds Record uses Resend as a subprocessor to send them on behalf of practitioners. Resend receives the recipient's email address and the appointment details included in the email. Resend stores email and log data in the United States for 30 days. International transfers are covered by Resend's [data processing addendum](https://resend.com/legal/dpa), which incorporates standard contractual clauses and the UK addendum where applicable.
 
+### Owner and vet form emails
+
+When a practitioner chooses to email an owner consultation form or vet declaration form, Wolds Record uses Resend as a subprocessor to send it on the practice's behalf. The practitioner checks the form and message before sending. These emails are not sent automatically.
+
+Resend receives the recipient's email address (a dog owner or vet practice), the subject and the practitioner's message, the practice's name and contact details, and a private link to the form. The message may name the client and their dog, and may include other information the practitioner adds, such as health details. The completed form is submitted on Wolds Record, not by email. Replies go to the practice's email address, where it has provided one.
+
+Resend stores email and log data in the United States for 30 days. International transfers are covered by Resend's [data processing addendum](https://resend.com/legal/dpa), which incorporates standard contractual clauses and the UK addendum where applicable.
+
+Wolds Record keeps the recipient's email address, the subject and message, who sent it and when, and its delivery status with the treatment record, for as long as that record is kept. Resend tells us if an email is delivered, delayed, bounced or marked as spam. We do not track whether it is opened or read. If an email bounces or is marked as spam, Wolds Record stops sending booking and form emails from that practice to that address. The list of blocked addresses holds a keyed hash, not the address itself, and is kept until the practice's organisation is deleted from Wolds Record.
+
 ### Wording for practitioners' privacy notices
 
-Practitioners are responsible for their own privacy notices as controllers of their clients' personal data. Update your notice before taking client payments through Stripe. You can adapt the following wording to reflect the booking emails and payment services you use:
+Practitioners are responsible for their own privacy notices as controllers of their clients' personal data. Update your notice before taking client payments through Stripe or emailing forms to owners or vets. You can adapt the following wording to reflect the booking emails, form emails and payment services you use:
 
 We use Wolds Record to manage appointments and send booking emails. Wolds Record uses Resend to deliver these emails. Resend receives your email address and the appointment details included in the email, and stores email and log data in the United States for 30 days. Transfers are covered by contractual safeguards, including standard contractual clauses and the UK addendum where applicable.
+
+We may use Wolds Record to email you a form to complete, or to email your vet a declaration form about your dog. Wolds Record uses Resend to deliver these emails. Resend receives the recipient's email address, our message, which may include your name, your dog's name and other details we add, our contact details and a private link to the form. It stores email and log data in the United States for 30 days. Transfers are covered by contractual safeguards, including standard contractual clauses and the UK addendum where applicable. We keep a copy of the message, the address it was sent to and its delivery status with your dog's treatment record, for as long as we keep that record. We do not track whether the email is opened or read.
 
 If you pay for an appointment online, we are the merchant and use Stripe as our payment provider through our own Stripe account. Wolds Record creates this account through Stripe Connect and processes booking payment data on our behalf. Wolds Record sends Stripe your email address, the service name, appointment date and time, amount and currency, and an internal payment identifier. You enter your card details directly in Stripe Checkout; Wolds Record does not receive or store them. Wolds Record stores payment and refund status, amounts and Stripe references to help us manage payments and refunds.
 
