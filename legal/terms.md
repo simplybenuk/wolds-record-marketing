@@ -1,6 +1,6 @@
 # Terms and Conditions
 
-_Last updated: 2026-11-04_
+_Last updated: 2026-12-24_
 
 These Terms and Conditions ("Terms") govern your use of Wolds Record provided by Benjamin Whitfield-Heap, trading as Wolds Record.
 
@@ -30,7 +30,7 @@ We aim to provide reliable service but do not guarantee uninterrupted availabili
 
 ## Fees and billing
 
-If paid plans are introduced, applicable fees and billing terms will be presented before purchase.
+Wolds Record offers free and paid plans. For paid plans, applicable fees and billing terms are presented before purchase.
 
 ## Communications
 
@@ -52,7 +52,7 @@ We may update these Terms from time to time. Continued use of the service after 
 
 We use different analytics providers depending on context:
 
-- Google Analytics 4 (GA4) on the marketing website
+- Google Analytics 4 (GA4) and PostHog on the marketing website, with consent
 - PostHog in the application
 
 ## Contact
