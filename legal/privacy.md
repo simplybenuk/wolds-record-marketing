@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-24_
 
 Benjamin Whitfield-Heap, trading as Wolds Record ("Wolds Record", "we", "us", "our") respects your privacy and is committed to protecting your personal information.
 

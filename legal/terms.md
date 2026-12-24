@@ -1,6 +1,6 @@
 # Terms and Conditions
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-24_
 
 These Terms and Conditions ("Terms") govern your use of Wolds Record provided by Benjamin Whitfield-Heap, trading as Wolds Record.
 
